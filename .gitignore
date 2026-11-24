@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+__pycache__/
+*.zip
+*.faiss
+*.pkl
+indexes/
+export_1/
+data/res.csv
