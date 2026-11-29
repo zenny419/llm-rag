@@ -8,3 +8,9 @@ __pycache__/
 indexes/
 export_1/
 data/res.csv
+data/corpus/
+.venv-llm/
+data/*.zip
+pseudocode/
+README.md
+llm_rag_*.md
