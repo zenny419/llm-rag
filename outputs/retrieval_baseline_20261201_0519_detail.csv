@@ -1,0 +1,106 @@
+id,question,doc_id,source_rule,n_source_chunks,first_hit_rank,reciprocal_rank,n_hits_top10,hit_at_1,hit_at_3,hit_at_5,hit_at_10
+26,"Ngân hàng VPBank nghỉ Tết Âm lịch 2025 vào những ngày nào theo thông báo chính thức, và có lưu ý gì về hoạt động quầy giao dịch và kênh trực tuyến trong thời gian này?",6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+27,Ngân hàng OCB nghỉ lễ Quốc khánh 2/9/2025 vào ngày nào và các kênh giao dịch có hoạt động không?,6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+28,Ngân hàng Standard Chartered (Việt Nam) sẽ nghỉ lễ Quốc khánh 2/9/2025 trong bao lâu theo thông báo và quy định hiện hành?,6150/TB-BLĐTBXH,first_id_in_file,4,10,0.1,1,0,0,0,1
+29,"Ngân hàng Vietcombank nghỉ lễ 30/4/2025 vào những ngày nào, có lịch làm bù và hoạt động dịch vụ ra sao trong dịp này?",6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+30,"Vietcombank sẽ nghỉ Tết Nguyên đán 2025 trong khoảng thời gian nào, và khi nào ngân hàng hoạt động trở lại? (vui lòng nêu căn cứ pháp lý nếu có)",6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+31,Ngân hàng LPBank nghỉ lễ 30/4 và 1/5 năm 2025 từ ngày nào và khi nào hoạt động giao dịch trở lại? Văn bản nào hướng dẫn lịch này và các lưu ý liên quan?,6150/TB-BLĐTBXH,first_id_in_file,4,3,0.3333333333333333,3,0,1,1,1
+33,Ngân hàng Eximbank nghỉ Tết Âm lịch 2025 vào những ngày nào theo thông báo chính thức và các giao dịch điện tử (Internet/Mobile/ATM) có hoạt động trong kỳ nghỉ không?,6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+34,Ngân hàng HDBank sẽ nghỉ Tết Âm lịch 2025 vào những ngày nào theo thông báo chính thức?,6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+35,Chi tiết lịch nghỉ Tết Nguyên đán 2025 của Agribank được quy định thế nào và ngân hàng có hoạt động giao dịch nào vẫn thực hiện được trong thời gian nghỉ?,6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+36,Ngân hàng VIB nghỉ Tết Âm lịch năm 2025 vào những ngày nào theo quy định hiện hành và các quy định pháp luật/lưu ý liên quan?,6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+37,Ngân hàng MB (MBBank Quân đội) nghỉ lễ dịp 30/4 - 1/5/2025 như thế nào theo quy định hiện hành?,6150/TB-BLĐTBXH,first_id_in_file,4,1,1.0,3,1,1,1,1
+38,"Ngân hàng BIDV nghỉ Tết Nguyên đán 2025 theo lịch nào, chi tiết các ngày nghỉ và hoạt động kênh dịch vụ trong thời gian đó là ra sao?",6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+39,"TPBank nghỉ Tết Âm lịch năm 2025 vào những ngày nào theo thông báo chính thức, và hệ thống ngân hàng có hoạt động trong thời gian đó không?",6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+40,Ngân hàng Sacombank sẽ nghỉ Tết Âm lịch 2025 vào những ngày nào và các kênh giao dịch có hoạt động không?,6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+41,Ngân hàng ACB nghỉ Tết Âm lịch 2025 vào những ngày nào và có căn cứ pháp lý nào cho lịch nghỉ đó?,6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+42,SeABank nghỉ Tết Âm lịch 2025 vào thời gian nào? Quy định nghỉ lễ áp dụng thế nào cho người lao động và hệ thống dịch vụ điện tử của SeABank có hoạt động trong dịp nghỉ không?,6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+43,Ngân hàng TMCP Sài Gòn (SCB) nghỉ lễ 30/4 và 01/5 năm 2025 như thế nào theo quy định của cơ quan nhà nước?,6150/TB-BLĐTBXH,first_id_in_file,4,1,1.0,2,1,1,1,1
+45,Ngân hàng VietinBank sẽ nghỉ Tết Nguyên đán năm 2025 trong khoảng thời gian nào và theo quy định nào?,6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+46,Ngân hàng OCB (Ngân hàng TMCP Phương Đông) nghỉ Tết Âm lịch năm 2025 vào ngày nào và lịch khai trương trở lại ra sao?,6150/TB-BLĐTBXH,first_id_in_file,4,0,0.0,0,0,0,0,0
+363,"Công điện số 99/CĐ-TTg năm 2025 do Thủ tướng ban hành ngày 27/6/2025 quy định như thế nào để đảm bảo lĩnh vực tài chính, ngân hàng hoạt động liên tục, không gián đoạn khi điều chỉnh đơn vị hành chính và thực hiện mô hình chính quyền địa phương hai cấp?",66/NQ-CP,id_in_header,41,0,0.0,0,0,0,0,0
+378,Xin hỏi mẫu công văn để giải thích/điều chỉnh sai lệch số tài khoản ngân hàng liên quan tới thanh toán bảo hiểm (bản cập nhật năm 2025) có nội dung và mẫu cụ thể như thế nào?,30/2020/NĐ-CP,id_in_header,65,0,0.0,0,0,0,0,0
+379,Doanh nghiệp phải nộp bao nhiêu phần trăm tiền đóng bảo hiểm xã hội bắt buộc cho người lao động trong năm 2025 (chi tiết theo từng quỹ và căn cứ pháp lý)?,595/QĐ-BHXH,first_id_in_file,86,0,0.0,0,0,0,0,0
+433,"Kể từ ngày 1/7/2025, theo Nghị định số 156/2025/NĐ-CP, mức hạn mức cho vay không cần tài sản bảo đảm phục vụ nông nghiệp, nông thôn được nâng lên mức tối đa bao nhiêu cho từng loại đối tượng?",55/2015/NĐ-CP,id_in_header,7,0,0.0,0,0,0,0,0
+434,"Những loại hoạt động, mục đích nào được xem là lĩnh vực được hỗ trợ cho vay để phát triển nông nghiệp và nông thôn theo quy định hiện hành?",55/2015/NĐ-CP,id_in_header,7,0,0.0,0,0,0,0,0
+435,"Những nguyên tắc nào chi phối việc tổ chức tín dụng cho vay phục vụ phát triển nông nghiệp, nông thôn theo Nghị định 55 (sửa đổi bởi Nghị định 156/2025)?",55/2015/NĐ-CP,id_in_header,7,0,0.0,0,0,0,0,0
+436,"Theo quy định hiện hành, lãi suất áp dụng cho các khoản vay phục vụ nông nghiệp và nông thôn được xác định ra sao và trong những trường hợp đặc biệt được điều chỉnh thế nào?",55/2015/NĐ-CP,id_in_header,7,0,0.0,0,0,0,0,0
+614,Mức tối đa mà Tổ chức Bảo hiểm Tiền gửi phải chi trả cho một người tại một tổ chức tham gia bảo hiểm khi phát sinh nghĩa vụ theo quy định hiện hành là bao nhiêu tiền?,32/2021/QĐ-TT,id_in_header,40,0,0.0,0,0,0,0,0
+732,Những đối tượng nào được phép tiếp cận và vay vốn tại Ngân hàng Chính sách Xã hội theo quy định hiện hành?,16/2003/QĐ-TT,id_in_header,70,0,0.0,0,0,0,0,0
+733,"Theo quy định của Ngân hàng Chính sách Xã hội, có những loại khoản vay nào và khoảng thời hạn tương ứng cho mỗi loại?",16/2003/QĐ-TT,id_in_header,70,0,0.0,0,0,0,0,0
+734,Những điều kiện cụ thể nào mà cá nhân hoặc hộ gia đình phải thỏa để đủ điều kiện vay vốn từ Ngân hàng Chính sách Xã hội?,16/2003/QĐ-TT,id_in_header,70,0,0.0,0,0,0,0,0
+735,"Theo quy định, vốn cho vay từ Ngân hàng Chính sách Xã hội được phép sử dụng cho những mục đích cụ thể nào tùy theo từng đối tượng thụ hưởng?",16/2003/QĐ-TT,id_in_header,70,0,0.0,0,0,0,0,0
+903,"Mức tối đa tổ chức bảo hiểm tiền gửi phải trả cho một người tại một ngân hàng khi phải chi trả bảo hiểm là bao nhiêu, tính cả gốc và lãi?",32/2021/QĐ-TT,id_in_header,40,0,0.0,0,0,0,0,0
+918,"Theo quy định hiện hành, những loại tổ chức nào bắt buộc tham gia vào hệ thống bảo hiểm tiền gửi ở Việt Nam?",68/2013/NĐ-CP,id_in_header,9,2,0.5,1,0,1,1,1
+966,Ngạch kiểm soát viên trong ngành Ngân hàng được xếp vào loại bảng lương công chức nào theo quy định hiện hành?,14/2022/TT-NHNN,first_id_in_file,16,10,0.1,1,0,0,0,1
+967,"Hiện nay, với mức lương cơ sở đang áp dụng, tiền lương thực lĩnh của kiểm soát viên ngân hàng theo các bậc hệ số được tính ra sao và có các con số cụ thể nào?",07/2024/TT-BNV,first_id_in_file,8,0,0.0,0,0,0,0,0
+968,"Những yêu cầu về học vấn, chứng chỉ và kinh nghiệm để một người được công nhận là kiểm soát viên tại Ngân hàng Nhà nước gồm những gì theo quy định hiện hành?",14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+1052,"Theo Quyết định 1395/QĐ-TTg (Điều lệ DIV), quyền hạn và những công việc mà Bảo hiểm tiền gửi Việt Nam được phép thực hiện gồm những nội dung gì?",68/2013/NĐ-CP,id_in_header,9,0,0.0,0,0,0,0,0
+1129,"Theo quy định hiện hành, VBSP thuộc loại tổ chức tín dụng nào và trụ sở chính của Ngân hàng Chính sách xã hội được đặt tại tỉnh/thành phố nào?",16/2003/QĐ-TT,id_in_header,70,0,0.0,0,0,0,0,0
+1130,"Những quy định pháp luật hiện hành có cho phép sinh viên, học sinh gặp khó khăn vay vốn từ Ngân hàng Chính sách xã hội không, và khoản vay đó được phép chi vào những mục đích gì?",16/2003/QĐ-TT,id_in_header,70,0,0.0,0,0,0,0,0
+1141,Mức tối đa mà Bảo hiểm tiền gửi có trách nhiệm trả cho một người tại một tổ chức tham gia bảo hiểm khi xảy ra sự kiện chi trả là bao nhiêu tiền?,32/2021/QĐ-TT,id_in_header,40,0,0.0,0,0,0,0,0
+1161,"Khi xác định thu nhập chịu thuế thu nhập doanh nghiệp, tiền lãi từ tiền gửi ngân hàng có được tính vào thu nhập chịu thuế TNDN hay không?",78/2014/TT-BTC,id_in_header,44,3,0.3333333333333333,2,0,1,1,1
+1162,Mức tối đa mà tổ chức bảo hiểm tiền gửi sẽ chi trả cho một người tại cùng một ngân hàng khi có phát sinh nghĩa vụ bảo hiểm là bao nhiêu?,32/2021/QĐ-TT,id_in_header,40,0,0.0,0,0,0,0,0
+1215,"Theo quy định hiện hành, điều kiện và mục đích sử dụng vốn để được cấp vay ưu đãi từ Ngân hàng Chính sách xã hội gồm những yêu cầu gì và vốn vay được sử dụng vào những mục đích nào?",78/2002/NĐ-CP,id_in_header,529,3,0.3333333333333333,1,0,1,1,1
+1261,"Văn bản Pháp lệnh về ngoại hối hiện hành là văn bản nào và những nghị định, thông tư hướng dẫn liên quan (đã cập nhật đến năm 2025) gồm những văn bản nào?",07/VBHN-VPQH,first_id_in_file,60,0,0.0,0,0,0,0,0
+1264,"Quyết định 1394/QĐ-TTg (Điều 3) quy định những nhiệm vụ và quyền hạn nào cho Bảo hiểm tiền gửi Việt Nam? Vui lòng liệt kê đầy đủ 22 nhiệm vụ, quyền hạn.",68/2013/NĐ-CP,id_in_header,9,0,0.0,0,0,0,0,0
+1282,"Khi một ngân hàng bị tuyên bố phá sản, mức tối đa mà tổ chức bảo hiểm tiền gửi chi trả cho mỗi người gửi tiền tại ngân hàng đó là bao nhiêu theo quy định hiện hành?",32/2021/QĐ-TT,id_in_header,40,0,0.0,0,0,0,0,0
+1325,"Theo quy định pháp luật hiện hành, tiền kiều hối gửi về Việt Nam có phải chịu thuế thu nhập cá nhân không và quy định pháp luật nào quy định về miễn thuế đối với khoản tiền này?",111/2013/TT-BTC,id_in_header,30,0,0.0,0,0,0,0,0
+1440,Những chức danh nào được xếp vào nhóm công chức ngân hàng theo quy định hiện hành?,14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+1441,"Người tốt nghiệp cử nhân ngành luật có đủ điều kiện để tuyển dụng vào các vị trí công chức tại Ngân hàng Nhà nước không, và nếu được thì ở những ngạch nào?",14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+1442,Những yêu cầu chung về phẩm chất đạo đức và chính trị mà một công chức làm việc trong hệ thống ngân hàng phải đáp ứng là gì?,14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+1490,Mức lãi suất ưu đãi hiện áp dụng cho khoản vay sinh viên là bao nhiêu mỗi tháng?,157/2007/QĐ-TT,id_in_header,130,0,0.0,0,0,0,0,0
+1491,Người học bị mồ côi (một hoặc cả hai cha mẹ) có nằm trong nhóm đối tượng được vay vốn sinh viên ưu đãi theo quy định không?,157/2007/QĐ-TT,id_in_header,130,0,0.0,0,0,0,0,0
+1492,Ngân hàng Chính sách xã hội phải đảm nhiệm những công việc gì liên quan đến việc triển khai chính sách cho vay dành cho sinh viên?,157/2007/QĐ-TT,id_in_header,130,0,0.0,0,0,0,0,0
+1516,Các khoản lỗ do chênh lệch tỷ giá phát sinh khi đánh giá lại các khoản nợ phải trả bằng ngoại tệ vào cuối kỳ có được tính là chi phí được trừ khi xác định thu nhập chịu thuế TNDN không?,78/2014/TT-BTC,id_in_header,44,1,1.0,4,1,1,1,1
+1524,"Thuế giá trị gia tăng đầu vào phát sinh khi tổ chức tín dụng mua sắm tài sản cố định có được khấu trừ không? Nếu không, các quy định pháp lý nào quy định điều này, và khi mua thiết bị nhỏ dưới 30 triệu đồng nên xử lý thuế GTGT như thế nào?",45/2013/TT-BTC,id_in_header,12,0,0.0,0,0,0,0,0
+1525,"Các quy tắc quản lý, theo dõi và hạch toán tài sản cố định được pháp luật quy định thế nào (hồ sơ, phân loại, theo dõi giá trị, khấu hao, quản lý tài sản chờ thanh lý và tài sản đã khấu hao hết)?",45/2013/TT-BTC,id_in_header,12,0,0.0,0,0,0,0,0
+1526,"Theo quy định hiện hành, tài sản cố định hữu hình của doanh nghiệp được phân thành những nhóm nào và cụ thể có bao nhiêu loại?",45/2013/TT-BTC,id_in_header,12,0,0.0,0,0,0,0,0
+1545,Những nhóm sinh viên nào đủ điều kiện để được xét vay vốn sinh viên theo quy định hiện hành?,157/2007/QĐ-TT,id_in_header,130,0,0.0,0,0,0,0,0
+1546,"Để sinh viên năm nhất được cấp khoản vay sinh viên, họ phải thoả những điều kiện pháp lý nào?",157/2007/QĐ-TT,id_in_header,130,0,0.0,0,0,0,0,0
+1547,"Theo quy định hiện hành, hạn mức tối đa của khoản vay sinh viên cho sinh viên năm nhất là bao nhiêu tiền mỗi tháng?",157/2007/QĐ-TT,id_in_header,130,0,0.0,0,0,0,0,0
+1555,Mức phạt áp với hành vi chỉnh sửa sao kê giả hoặc chiếm đoạt tiền quyên góp ủng hộ nạn nhân bão số 3 là bao nhiêu?,15/2020/NĐ-CP,id_in_header,10,0,0.0,0,0,0,0,0
+1563,"Đến thời điểm nào quy định mức lãi suất ưu đãi 4,8%/năm cho vay mua nhà ở xã hội trong năm 2024 còn có hiệu lực?",100/2015/NĐ-CP,id_in_header,97,2,0.5,1,0,1,1,1
+1570,"Ngân hàng Vietcombank có lịch nghỉ lễ Quốc khánh 2/9/2024 như thế nào? Căn cứ quy định chung, Vietcombank nghỉ những ngày nào trong dịp này?",5015/TB-LĐTBXH,first_id_in_file,4,1,1.0,2,1,1,1,1
+1640,Ngân hàng sẽ nghỉ lễ Quốc khánh 2/9 năm 2024 vào những ngày nào theo quy định hiện hành?,5015/TB-LĐTBXH,first_id_in_file,4,1,1.0,2,1,1,1,1
+1679,Những yêu cầu bắt buộc nào phải thỏa để sinh viên được hưởng khoản vay sinh viên theo quy định năm 2024?,157/2007/QĐ-TT,id_in_header,130,0,0.0,0,0,0,0,0
+1680,Những nhóm đối tượng sinh viên nào được quyền vay vốn theo chính sách vay vốn sinh viên hiện hành (theo quy định vừa sửa đổi)?,157/2007/QĐ-TT,id_in_header,130,0,0.0,0,0,0,0,0
+1707,Những chức danh và mã số ngạch nào được quy định cho công chức thuộc chuyên ngành Ngân hàng?,14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+1708,"Khi mức lương cơ sở được điều chỉnh lên 2,34 triệu đồng/tháng, mức lương theo bảng áp dụng cho ngạch Kiểm soát viên cao cấp (A3.1) sẽ được tính và có các bậc tiền lương cụ thể như thế nào?",14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+1794,"Theo quy định hiện hành năm 2024, những loại ngân hàng, tổ chức tín dụng nào bắt buộc tham gia chế độ bảo hiểm tiền gửi và có bảo hiểm cho tiền gửi của người dân?",68/2013/NĐ-CP,id_in_header,9,1,1.0,1,1,1,1,1
+1795,"Khi một tổ chức tín dụng bị tuyên bố phá sản, mức bồi thường tối đa mà người gửi tiền được nhận từ quỹ bảo hiểm tiền gửi là bao nhiêu theo quy định hiện hành?",32/2021/QĐ-TT,id_in_header,40,0,0.0,0,0,0,0,0
+1824,"Năm 2024, mức lãi suất ưu đãi áp dụng cho các khoản vay mua/thuê mua nhà ở xã hội là bao nhiêu và hợp đồng thuê mua nhà ở xã hội phải có thời gian thanh toán tối thiểu bao nhiêu năm?",100/2015/NĐ-CP,id_in_header,97,1,1.0,1,1,1,1,1
+1881,"Theo quy định hiện hành, vào thời điểm nào phải lấy tỷ giá ngoại tệ để chuyển đổi tiền lương tính đóng BHXH bắt buộc khi hợp đồng lao động ghi lương bằng ngoại tệ?",115/2015/NĐ-CP,id_in_header,613,6,0.16666666666666666,1,0,0,0,1
+1882,"Theo quy định hiện hành, các khoản nào được tính vào tiền lương tháng làm căn cứ để đóng BHXH bắt buộc (ví dụ mức lương, phụ cấp, khoản bổ sung, và trường hợp người quản lý doanh nghiệp)?",115/2015/NĐ-CP,id_in_header,613,0,0.0,0,0,0,0,0
+1885,Mức tối đa mà tổ chức bảo hiểm tiền gửi phải chi trả cho người gửi tại cùng một tổ chức tham gia bảo hiểm hiện nay là bao nhiêu?,32/2021/QĐ-TT,id_in_header,40,0,0.0,0,0,0,0,0
+1983,"Sau khi nhà nước điều chỉnh mức lương cơ sở lên khoảng 2,34 triệu đồng/tháng, mức lương và bảng hệ số áp dụng cho các ngạch công chức chuyên ngành trong ngành Ngân hàng được xác định thế nào (với từng ngạch và phạm vi hệ số), và cách tính lương cụ thể?",73/2024/NĐ-CP,first_id_in_file,9,0,0.0,0,0,0,0,0
+1984,Những tiêu chuẩn về phẩm chất chung bắt buộc đối với công chức làm việc trong ngành Ngân hàng được quy định như thế nào theo văn bản hiện hành?,14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+1985,"Để đảm nhiệm chức danh Kiểm soát viên cao cấp trong hệ công chức chuyên ngành Ngân hàng, người dự tuyển cần có những văn bằng, chứng chỉ, kỹ năng và điều kiện nào theo quy định hiện hành?",14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+2140,Ngạch Kiểm soát viên cao cấp trong ngân hàng yêu cầu bằng đại học chuyên ngành nào theo quy định hiện hành?,14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+2141,"Theo quy định hiện hành, những yêu cầu phẩm chất chung mà một kiểm soát viên cao cấp ngân hàng phải đáp ứng là gì?",14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+2142,"Theo quy định hiện hành, hệ số lương áp dụng cho ngạch Kiểm soát viên cao cấp ngân hàng là bao nhiêu và quy định xếp lương dựa trên văn bản nào?",14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+2147,"Nếu một ngân hàng bị phá sản thì khách hàng gửi tiền có được rút toàn bộ số tiền đã gửi hay chỉ được nhận khoản bồi thường theo bảo hiểm tiền gửi, và mức bồi thường đó là bao nhiêu?",32/2021/QĐ-TT,id_in_header,40,0,0.0,0,0,0,0,0
+2167,"Để được công nhận là kiểm soát viên chính trong ngành ngân hàng, ứng viên cần có bằng đại học chuyên ngành nào?",14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+2168,Mức hệ số lương áp dụng cho ngạch kiểm soát viên chính trong ngành ngân hàng hiện là bao nhiêu?,14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+2169,Những yêu cầu về năng lực chuyên môn và nghiệp vụ mà một kiểm soát viên chính ngân hàng phải đạt được bao gồm những gì?,14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+2235,Hiện nay Ngân hàng Chính sách xã hội thu hút vốn bằng những hình thức cụ thể nào theo quy định pháp luật?,62/2016/TT-BTC,id_in_header,29,0,0.0,0,0,0,0,0
+2237,"Tổ chức bộ máy của Ngân hàng Chính sách xã hội được sắp xếp theo mô hình nào, gồm những đơn vị nào theo quy định hiện hành?",131/2002/QĐ-TT,id_in_header,59,0,0.0,0,0,0,0,0
+2263,"Ngân hàng Vietcombank bố trí nghỉ lễ 30/4-1/5/2024 cụ thể thế nào? Liệu cán bộ, nhân viên Vietcombank có được nghỉ liên tục 5 ngày hay không?",1570/TB-BLĐTBXH,first_id_in_file,3,4,0.25,1,0,0,1,1
+2305,Bản chất của bảo hiểm tiền gửi là gì và khi một ngân hàng bị tuyên bố phá sản thì mức tối đa mà tổ chức bảo hiểm tiền gửi sẽ chi trả cho mỗi người gửi là bao nhiêu?,32/2021/QĐ-TT,id_in_header,40,0,0.0,0,0,0,0,0
+2386,Mẫu thuyết minh quyết toán cho đơn vị hành chính sự nghiệp áp dụng mẫu nào theo quy định mới nhất (2024) và ở đâu có thể tải biểu mẫu đó?,107/2017/TT-BTC,id_in_header,38,0,0.0,0,0,0,0,0
+2387,"Theo quy định hiện hành, quy trình và nguyên tắc lập báo cáo quyết toán cho đơn vị hành chính sự nghiệp năm 2024 được thực hiện thế nào? Những bước, nguyên tắc và lưu ý cụ thể là gì?",107/2017/TT-BTC,id_in_header,38,0,0.0,0,0,0,0,0
+2388,"Đơn vị hành chính sự nghiệp phải nộp báo cáo quyết toán năm cho cơ quan nào theo quy định hiện hành và gồm những báo cáo, biểu mẫu gì?",107/2017/TT-BTC,id_in_header,38,0,0.0,0,0,0,0,0
+2482,"Theo pháp luật hiện hành, thu nhập từ lãi tiền gửi ở ngân hàng có phải chịu thuế thu nhập cá nhân không?",111/2013/TT-BTC,id_in_header,30,0,0.0,0,0,0,0,0
+2522,"Khi lập quyết toán thuế, cách xác định phần thu nhập phát sinh từ chênh lệch tỷ giá hối đoái được thực hiện ra sao theo quy định hiện hành?",78/2014/TT-BTC,id_in_header,44,10,0.1,1,0,0,0,1
+2536,Tôi đang có 2 cuốn sổ BHXH và nhận thấy một tháng đã bị đóng trùng ở cả hai sổ. Xin hỏi tôi có thể được hoàn lại khoản đóng BHXH của một bên không và cần làm thủ tục như thế nào để được gộp sổ và hoàn trả tiền đóng trùng?,595/QĐ-BHXH,first_id_in_file,86,10,0.1,1,0,0,0,1
+2612,Ngân hàng có thể tiếp tục làm việc tới ngày nào trước khi nghỉ Tết Âm lịch năm 2024 theo quy định hiện hành và quy chế riêng của từng ngân hàng?,5015/TB-LĐTBXH,first_id_in_file,4,3,0.3333333333333333,1,0,1,1,1
+2613,"Theo quy định hiện hành, yêu cầu về trình độ chuyên môn và kỹ năng nghiệp vụ đối với vị trí Thủ kho, Thủ quỹ trong ngân hàng bao gồm những nội dung cụ thể nào?",14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+2614,Các nguyên tắc khi xếp lương cho công chức thuộc các ngạch chuyên ngành Ngân hàng được quy định ra sao theo Thông tư 14/2022/TT-NHNN?,14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+2647,Ngân hàng sẽ nghỉ Tết Âm lịch năm 2024 vào những ngày nào theo quy định và lịch tham khảo của các ngân hàng thương mại?,5015/TB-LĐTBXH,first_id_in_file,4,2,0.5,1,0,1,1,1
+2648,"Theo quy định hiện hành, yêu cầu năng lực chuyên môn và nghiệp vụ cụ thể dành cho ngạch Nhân viên Tiền tệ - Kho quỹ gồm những nội dung nào?",14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+2649,Các nguyên tắc khi xếp lương cho các ngạch công chức thuộc chuyên ngành Ngân hàng theo Thông tư 14/2022/TT-NHNN được quy định ra sao?,14/2022/TT-NHNN,first_id_in_file,16,0,0.0,0,0,0,0,0
+2663,"Với tiệm buôn bán vàng không công khai treo bảng giá, mức xử phạt theo quy định pháp luật hiện hành là bao nhiêu?",109/2013/NĐ-CP,id_in_header,5,0,0.0,0,0,0,0,0
+2721,"Cho tôi hỏi pháp luật hiện hành quy định thế nào về chính sách vay vốn dành cho sinh viên trong năm 2024: ai được hưởng, điều kiện ra sao và mức vay, có điểm gì khác biệt so với trước không?",157/2007/QĐ-TT,id_in_header,130,4,0.25,1,0,0,1,1
+2722,"Ai là đối tượng được hưởng chương trình vay vốn dành cho học sinh, sinh viên theo quy định hiện hành (áp dụng cho năm 2024)?",157/2007/QĐ-TT,id_in_header,130,0,0.0,0,0,0,0,0
+2723,Những điều kiện cụ thể nào sinh viên phải đáp ứng để được vay vốn theo chính sách hiện hành (năm 2024)?,157/2007/QĐ-TT,id_in_header,130,0,0.0,0,0,0,0,0
+2724,Có đúng là mức vay tối đa cho sinh viên hiện nay là 4.000.000 đồng mỗi tháng và mức đó áp dụng như thế nào trong thực tế?,157/2007/QĐ-TT,id_in_header,130,0,0.0,0,0,0,0,0
