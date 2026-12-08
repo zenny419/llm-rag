@@ -12,5 +12,4 @@ data/corpus/
 .venv-llm/
 data/*.zip
 pseudocode/
-README.md
 llm_rag_*.md

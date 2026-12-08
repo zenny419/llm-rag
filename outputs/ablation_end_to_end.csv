@@ -1,0 +1,7 @@
+configuration,run_id,retrieval_run_id,Hit@5,n,Cosine,Jaccard,Token_Overlap,BLEU,ROUGE_L,gpu,total_time_min
+Baseline,baseline_teacher_20261128_1058,retrieval_baseline_20261201_0519,0.1524,150,0.6767,0.1825,0.7621,0.1976,0.0808,NVIDIA L4,30.3
++ Answer-only decoding,answer_only_decoding_20261128_1305,retrieval_baseline_20261201_0519,0.1524,150,0.5994,0.1688,0.2124,0.2352,0.1696,NVIDIA L4,32.6
++ Qwen2.5-3B-Instruct,qwen25_3b_instruct_20261201_0908,retrieval_baseline_20261201_0519,0.1524,150,0.6571,0.2067,0.2684,0.0709,0.1539,NVIDIA L4,14.3
++ Citation prompt,citation_prompt_20261201_1913,retrieval_baseline_20261201_0519,0.1524,150,0.7378,0.2792,0.4004,0.3149,0.2286,NVIDIA L4,44.1
++ Article chunking,article_chunking_20261202_1031,retrieval_article_chunking_20261201_2038,0.2,150,0.7435,0.2832,0.411,0.3046,0.2237,NVIDIA L4,43.5
++ bge-m3 (final),bge_m3_20261203_0332,retrieval_bge_m3_20261202_1629,0.581,150,0.7336,0.2956,0.4373,0.3049,0.222,Tesla T4,85.7
